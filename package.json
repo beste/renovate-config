@@ -4,7 +4,7 @@
     "validate": "renovate-config-validator --strict --no-global base.json default.json github-actions.json lang-php.json npm.json php-composer.json php-platform.json renovate.json"
   },
   "devDependencies": {
-    "renovate": "44.257.9"
+    "renovate": "44.264.1"
   },
   "overrides": {
     "minimatch@>=7.0.0 <11.0.1": "^11.0.9"
